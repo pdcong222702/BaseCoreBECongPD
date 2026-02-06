@@ -1,0 +1,15 @@
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\bin\Debug\net8.0\BaseApplication.deps.json
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\bin\Debug\net8.0\BaseApplication.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\bin\Debug\net8.0\BaseApplication.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\bin\Debug\net8.0\BaseDomain.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\bin\Debug\net8.0\BaseDomain.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\BaseApplication.csproj.AssemblyReference.cache
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\BaseApplication.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\BaseApplication.AssemblyInfoInputs.cache
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\BaseApplication.AssemblyInfo.cs
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\BaseApplication.csproj.CoreCompileInputs.cache
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\BaseAppl.867A23F8.Up2Date
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\BaseApplication.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\refint\BaseApplication.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\BaseApplication.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\obj\Debug\net8.0\ref\BaseApplication.dll

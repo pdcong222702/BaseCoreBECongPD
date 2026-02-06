@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>EPS.BaseApplicationCongPD</id>
+    <version>1.0.5</version>
+    <authors>CongPD</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="EPS.BaseDomain" version="1.0.1" exclude="Build,Analyzers" />
+        <dependency id="AutoMapper" version="12.0.0" exclude="Build,Analyzers" />
+        <dependency id="AutoMapper.Data" version="7.0.0" exclude="Build,Analyzers" />
+        <dependency id="AutoMapper.Extensions.Microsoft.DependencyInjection" version="12.0.0" exclude="Build,Analyzers" />
+        <dependency id="EFCore.BulkExtensions" version="8.1.3" exclude="Build,Analyzers" />
+        <dependency id="FluentValidation.DependencyInjectionExtensions" version="11.12.0" exclude="Build,Analyzers" />
+        <dependency id="MediatR" version="12.5.0" exclude="Build,Analyzers" />
+        <dependency id="MediatR.Extensions.FluentValidation.AspNetCore" version="5.1.0" exclude="Build,Analyzers" />
+        <dependency id="MediatR.Extensions.Microsoft.DependencyInjection" version="10.0.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Mvc.Core" version="2.3.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore" version="8.0.23" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore.DynamicLinq" version="8.7.1" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.3" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApplication\bin\Debug\net8.0\BaseApplication.dll" target="lib\net8.0\BaseApplication.dll" />
+  </files>
+</package>

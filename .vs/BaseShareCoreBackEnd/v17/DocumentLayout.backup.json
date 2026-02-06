@@ -1,0 +1,626 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\configurationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\configurationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\baseapplication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\baseapplication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\queries\\getallquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\queries\\getallquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\queries\\basequeryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\queries\\basequeryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseinfrastructure\\configurationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|solutionrelative:baseinfrastructure\\configurationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapi\\configurationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|solutionrelative:baseapi\\configurationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\exceptions\\errorctr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\exceptions\\errorctr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapi\\base\\basecrudapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|solutionrelative:baseapi\\base\\basecrudapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5A9D2B-1F18-4A9E-8BBB-F7DE3532B028}|BaseDomain\\BaseDomain.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\basedomain\\entities\\basetableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5A9D2B-1F18-4A9E-8BBB-F7DE3532B028}|BaseDomain\\BaseDomain.csproj|solutionrelative:basedomain\\entities\\basetableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\commands\\updatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\commands\\updatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\commands\\deletecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\commands\\deletecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\commands\\createcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\commands\\createcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\commands\\basecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\commands\\basecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapi\\baseapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|solutionrelative:baseapi\\baseapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseinfrastructure\\baseinfrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|solutionrelative:baseinfrastructure\\baseinfrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5A9D2B-1F18-4A9E-8BBB-F7DE3532B028}|BaseDomain\\BaseDomain.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\basedomain\\basedomain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8F5A9D2B-1F18-4A9E-8BBB-F7DE3532B028}|BaseDomain\\BaseDomain.csproj|solutionrelative:basedomain\\basedomain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\queries\\getbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\queries\\getbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\dto\\responelistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\dto\\responelistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\baseapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\baseapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapi\\base\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|solutionrelative:baseapi\\base\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\exceptions\\rejectexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\exceptions\\rejectexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\dto\\basedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\dto\\basedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\exceptions\\dataexitsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\exceptions\\dataexitsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\exceptions\\errorcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\exceptions\\errorcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\interface\\ibasedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\interface\\ibasedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseinfrastructure\\data\\basedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|solutionrelative:baseinfrastructure\\data\\basedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\ultils\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\ultils\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\ultils\\algorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\ultils\\algorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseinfrastructure\\data\\auditableentitysavechangesinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|solutionrelative:baseinfrastructure\\data\\auditableentitysavechangesinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseinfrastructure\\files\\csvbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA56D509-C172-46EB-8547-A329686B5E0E}|BaseInfrastructure\\BaseInfrastructure.csproj|solutionrelative:baseinfrastructure\\files\\csvbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\interface\\icsvbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\interface\\icsvbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapi\\services\\identityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E7D5BA1-6EBD-47EA-A241-3377408B621B}|BaseApi\\BaseApi.csproj|solutionrelative:baseapi\\services\\identityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\interface\\iidentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\interface\\iidentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|d:\\myproject\\basesharecorebackend\\basesharecorebackend\\baseapplication\\dto\\currentuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D980CEC7-197D-4562-9CD7-BE225F592CC8}|BaseApplication\\BaseApplication.csproj|solutionrelative:baseapplication\\dto\\currentuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseApplication",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\BaseApplication.csproj",
+              "RelativeDocumentMoniker": "BaseApplication\\BaseApplication.csproj",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\BaseApplication.csproj",
+              "RelativeToolTip": "BaseApplication\\BaseApplication.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-05T07:26:40.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorCtr.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\ErrorCtr.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Exceptions\\ErrorCtr.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\ErrorCtr.cs",
+              "RelativeToolTip": "BaseApplication\\Exceptions\\ErrorCtr.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:35:16.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseCrudApiController.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\Base\\BaseCrudApiController.cs",
+              "RelativeDocumentMoniker": "BaseApi\\Base\\BaseCrudApiController.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\Base\\BaseCrudApiController.cs",
+              "RelativeToolTip": "BaseApi\\Base\\BaseCrudApiController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAMwDAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:48:10.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConfigurationService.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\ConfigurationService.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\ConfigurationService.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\ConfigurationService.cs",
+              "RelativeToolTip": "BaseApplication\\ConfigurationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:11:03.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConfigurationServices.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\ConfigurationServices.cs",
+              "RelativeDocumentMoniker": "BaseApi\\ConfigurationServices.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\ConfigurationServices.cs",
+              "RelativeToolTip": "BaseApi\\ConfigurationServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:13:04.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConfigurationServices.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\ConfigurationServices.cs",
+              "RelativeDocumentMoniker": "BaseInfrastructure\\ConfigurationServices.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\ConfigurationServices.cs",
+              "RelativeToolTip": "BaseInfrastructure\\ConfigurationServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:12:36.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetAllQuery.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Queries\\GetAllQuery.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Queries\\GetAllQuery.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Queries\\GetAllQuery.cs",
+              "RelativeToolTip": "BaseApplication\\Queries\\GetAllQuery.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:02:51.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseQueryHandler.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Queries\\BaseQueryHandler.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Queries\\BaseQueryHandler.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Queries\\BaseQueryHandler.cs",
+              "RelativeToolTip": "BaseApplication\\Queries\\BaseQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:59:35.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseTableEntity.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseDomain\\Entities\\BaseTableEntity.cs",
+              "RelativeDocumentMoniker": "BaseDomain\\Entities\\BaseTableEntity.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseDomain\\Entities\\BaseTableEntity.cs",
+              "RelativeToolTip": "BaseDomain\\Entities\\BaseTableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:50:07.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateCommand.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Commands\\UpdateCommand.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Commands\\UpdateCommand.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Commands\\UpdateCommand.cs",
+              "RelativeToolTip": "BaseApplication\\Commands\\UpdateCommand.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwC4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:32:56.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeleteCommand.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Commands\\DeleteCommand.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Commands\\DeleteCommand.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Commands\\DeleteCommand.cs",
+              "RelativeToolTip": "BaseApplication\\Commands\\DeleteCommand.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAABQwBsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:37:53.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateCommand.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Commands\\CreateCommand.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Commands\\CreateCommand.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Commands\\CreateCommand.cs",
+              "RelativeToolTip": "BaseApplication\\Commands\\CreateCommand.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:25:21.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseCommandHandler.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Commands\\BaseCommandHandler.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Commands\\BaseCommandHandler.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Commands\\BaseCommandHandler.cs",
+              "RelativeToolTip": "BaseApplication\\Commands\\BaseCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:24:27.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseApi",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\BaseApi.csproj",
+              "RelativeDocumentMoniker": "BaseApi\\BaseApi.csproj",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\BaseApi.csproj",
+              "RelativeToolTip": "BaseApi\\BaseApi.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T08:02:38.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseInfrastructure",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\BaseInfrastructure.csproj",
+              "RelativeDocumentMoniker": "BaseInfrastructure\\BaseInfrastructure.csproj",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\BaseInfrastructure.csproj",
+              "RelativeToolTip": "BaseInfrastructure\\BaseInfrastructure.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T08:08:13.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ResponeListDto.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\DTO\\ResponeListDto.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\DTO\\ResponeListDto.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\DTO\\ResponeListDto.cs",
+              "RelativeToolTip": "BaseApplication\\DTO\\ResponeListDto.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:56:27.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetByIdQuery.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Queries\\GetByIdQuery.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Queries\\GetByIdQuery.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Queries\\GetByIdQuery.cs",
+              "RelativeToolTip": "BaseApplication\\Queries\\GetByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:17:44.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseDomain",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseDomain\\BaseDomain.csproj",
+              "RelativeDocumentMoniker": "BaseDomain\\BaseDomain.csproj",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseDomain\\BaseDomain.csproj",
+              "RelativeToolTip": "BaseDomain\\BaseDomain.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T08:07:43.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BaseApiController.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\Base\\BaseApiController.cs",
+              "RelativeDocumentMoniker": "BaseApi\\Base\\BaseApiController.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\Base\\BaseApiController.cs",
+              "RelativeToolTip": "BaseApi\\Base\\BaseApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:46:12.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BaseApplication.csproj",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\BaseApplication.csproj",
+              "RelativeDocumentMoniker": "BaseApplication\\BaseApplication.csproj",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\BaseApplication.csproj",
+              "RelativeToolTip": "BaseApplication\\BaseApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T02:13:21.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseDTO.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\DTO\\BaseDTO.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\DTO\\BaseDTO.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\DTO\\BaseDTO.cs",
+              "RelativeToolTip": "BaseApplication\\DTO\\BaseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:52:24.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RejectException.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\RejectException.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Exceptions\\RejectException.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\RejectException.cs",
+              "RelativeToolTip": "BaseApplication\\Exceptions\\RejectException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:49:13.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "BaseApplication\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:47:25.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DataExitsException.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\DataExitsException.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Exceptions\\DataExitsException.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\DataExitsException.cs",
+              "RelativeToolTip": "BaseApplication\\Exceptions\\DataExitsException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:42:37.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorCode.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\ErrorCode.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Exceptions\\ErrorCode.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Exceptions\\ErrorCode.cs",
+              "RelativeToolTip": "BaseApplication\\Exceptions\\ErrorCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:29:13.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IBaseDbContext.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Interface\\IBaseDbContext.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Interface\\IBaseDbContext.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Interface\\IBaseDbContext.cs",
+              "RelativeToolTip": "BaseApplication\\Interface\\IBaseDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:24:44.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "StringExtensions.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Ultils\\StringExtensions.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Ultils\\StringExtensions.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Ultils\\StringExtensions.cs",
+              "RelativeToolTip": "BaseApplication\\Ultils\\StringExtensions.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T04:21:57.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Algorithm.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Ultils\\Algorithm.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Ultils\\Algorithm.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Ultils\\Algorithm.cs",
+              "RelativeToolTip": "BaseApplication\\Ultils\\Algorithm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T04:20:37.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CsvBuilder.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\Files\\CsvBuilder.cs",
+              "RelativeDocumentMoniker": "BaseInfrastructure\\Files\\CsvBuilder.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\Files\\CsvBuilder.cs",
+              "RelativeToolTip": "BaseInfrastructure\\Files\\CsvBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:46:57.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BaseDbContext.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\Data\\BaseDbContext.cs",
+              "RelativeDocumentMoniker": "BaseInfrastructure\\Data\\BaseDbContext.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\Data\\BaseDbContext.cs",
+              "RelativeToolTip": "BaseInfrastructure\\Data\\BaseDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:33:07.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuditableEntitySaveChangesInterceptor.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\Data\\AuditableEntitySaveChangesInterceptor.cs",
+              "RelativeDocumentMoniker": "BaseInfrastructure\\Data\\AuditableEntitySaveChangesInterceptor.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseInfrastructure\\Data\\AuditableEntitySaveChangesInterceptor.cs",
+              "RelativeToolTip": "BaseInfrastructure\\Data\\AuditableEntitySaveChangesInterceptor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:56:33.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ICsvBuilder.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Interface\\ICsvBuilder.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Interface\\ICsvBuilder.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Interface\\ICsvBuilder.cs",
+              "RelativeToolTip": "BaseApplication\\Interface\\ICsvBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:46:36.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IdentityService.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\Services\\IdentityService.cs",
+              "RelativeDocumentMoniker": "BaseApi\\Services\\IdentityService.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApi\\Services\\IdentityService.cs",
+              "RelativeToolTip": "BaseApi\\Services\\IdentityService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:05:17.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IIdentityService.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Interface\\IIdentityService.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\Interface\\IIdentityService.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\Interface\\IIdentityService.cs",
+              "RelativeToolTip": "BaseApplication\\Interface\\IIdentityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:02:33.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CurrentUserDTO.cs",
+              "DocumentMoniker": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\DTO\\CurrentUserDTO.cs",
+              "RelativeDocumentMoniker": "BaseApplication\\DTO\\CurrentUserDTO.cs",
+              "ToolTip": "D:\\MyProject\\BaseShareCoreBackEnd\\BaseShareCoreBackEnd\\BaseApplication\\DTO\\CurrentUserDTO.cs",
+              "RelativeToolTip": "BaseApplication\\DTO\\CurrentUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:03:11.626Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

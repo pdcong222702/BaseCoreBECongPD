@@ -1,0 +1,6 @@
+@BaseShareCoreBackEnd_HostAddress = http://localhost:5162
+
+GET {{BaseShareCoreBackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

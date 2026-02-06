@@ -1,0 +1,17 @@
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\bin\Debug\net8.0\BaseApi.deps.json
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\bin\Debug\net8.0\BaseApi.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\bin\Debug\net8.0\BaseApi.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\bin\Debug\net8.0\BaseApplication.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\bin\Debug\net8.0\BaseDomain.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\bin\Debug\net8.0\BaseApplication.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\bin\Debug\net8.0\BaseDomain.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\BaseApi.csproj.AssemblyReference.cache
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\BaseApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\BaseApi.AssemblyInfoInputs.cache
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\BaseApi.AssemblyInfo.cs
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\BaseApi.csproj.CoreCompileInputs.cache
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\BaseApi.csproj.Up2Date
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\BaseApi.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\refint\BaseApi.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\BaseApi.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseApi\obj\Debug\net8.0\ref\BaseApi.dll

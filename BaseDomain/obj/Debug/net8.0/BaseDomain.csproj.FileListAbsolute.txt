@@ -1,0 +1,11 @@
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\bin\Debug\net8.0\BaseDomain.deps.json
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\bin\Debug\net8.0\BaseDomain.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\bin\Debug\net8.0\BaseDomain.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\obj\Debug\net8.0\BaseDomain.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\obj\Debug\net8.0\BaseDomain.AssemblyInfoInputs.cache
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\obj\Debug\net8.0\BaseDomain.AssemblyInfo.cs
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\obj\Debug\net8.0\BaseDomain.csproj.CoreCompileInputs.cache
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\obj\Debug\net8.0\BaseDomain.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\obj\Debug\net8.0\refint\BaseDomain.dll
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\obj\Debug\net8.0\BaseDomain.pdb
+D:\MyProject\BaseShareCoreBackEnd\BaseShareCoreBackEnd\BaseDomain\obj\Debug\net8.0\ref\BaseDomain.dll
